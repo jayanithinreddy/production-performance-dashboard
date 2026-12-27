@@ -1,0 +1,11 @@
+machine_id,machine_name,machine_type,plant,install_year,rated_units_per_hr
+M01,CNC Lathe 1,CNC Lathe,Bengaluru,2012,60
+M02,CNC Lathe 2,CNC Lathe,Bengaluru,2019,60
+M03,CNC Milling 1,CNC Milling,Bengaluru,2016,45
+M04,CNC Milling 2,CNC Milling,Pune,2021,45
+M05,Hydraulic Press 1,Press,Pune,2010,90
+M06,Hydraulic Press 2,Press,Pune,2018,90
+M07,Grinder 1,Grinder,Chennai,2014,50
+M08,Grinder 2,Grinder,Chennai,2022,50
+M09,Drilling Unit 1,Drilling,Chennai,2017,70
+M10,Injection Molder 1,Injection Molding,Bengaluru,2020,80
